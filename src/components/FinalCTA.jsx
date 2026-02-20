@@ -1,6 +1,9 @@
 import React from 'react'
+import { useRouter } from 'next/navigation';
 
 const FinalCTA = () => {
+  const router = useRouter();
+
   return (
     <div>
       <section className="py-32 px-6 relative overflow-hidden" style={{ background: "#0a0a0a" }}>
