@@ -11,7 +11,7 @@ const Footer = () => {
             <span className="font-black text-white">NairaIQ</span>
           </div>
           <p className="text-gray-600 text-sm">Built for the 2026 Cavista Tech Hackathon · Real solutions for real people.</p>
-          <p className="text-gray-600 text-sm">Made with ❤️ in Lagos</p>
+          <p className="text-gray-600 text-sm">Made with ❤️ From ZionX Team</p>
         </div>
       </footer>
   )
