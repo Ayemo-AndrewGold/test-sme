@@ -21,6 +21,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        style={{ background: "#0a0a0a", margin: 0 }}
       >
         {children}
       </body>
